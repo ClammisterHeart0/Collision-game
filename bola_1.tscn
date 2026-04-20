@@ -1,0 +1,25 @@
+[gd_scene load_steps=5 format=3 uid="uid://b2hnqje50xaqy"]
+
+[ext_resource type="Script" uid="uid://c1jejx1lj2x5d" path="res://rigid_body_2d(bola1).gd" id="1_i1epj"]
+[ext_resource type="Texture2D" uid="uid://cw0rllfckla7a" path="res://New Piskel (4).png" id="2_i1epj"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_i1epj"]
+friction = 0.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_i1epj"]
+radius = 32.38827
+
+[node name="Bola_1" type="RigidBody2D"]
+physics_material_override = SubResource("PhysicsMaterial_i1epj")
+gravity_scale = 0.0
+inertia = 2.0
+can_sleep = false
+continuous_cd = 1
+linear_damp_mode = 1
+script = ExtResource("1_i1epj")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_i1epj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_i1epj")

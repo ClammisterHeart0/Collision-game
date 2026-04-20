@@ -1,0 +1,46 @@
+[gd_scene load_steps=7 format=3 uid="uid://drmfmskeqh07j"]
+
+[ext_resource type="PackedScene" uid="uid://b2hnqje50xaqy" path="res://bola_1.tscn" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://dk7n3r3hcnvfo" path="res://bola_2.tscn" id="2_h2yge"]
+[ext_resource type="PackedScene" uid="uid://cevg3rl6ooe11" path="res://parede.tscn" id="3_h2yge"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_0xm2m"]
+bounce = 1.0
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_h2yge"]
+bounce = 1.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_h2yge"]
+font_size = 32
+font_color = Color(0, 0.30980393, 0, 1)
+
+[node name="Main" type="Node2D"]
+
+[node name="Bola_1" parent="." instance=ExtResource("1_0xm2m")]
+position = Vector2(377, 268)
+physics_material_override = SubResource("PhysicsMaterial_0xm2m")
+
+[node name="Bola_2" parent="." instance=ExtResource("2_h2yge")]
+position = Vector2(719, 268)
+physics_material_override = SubResource("PhysicsMaterial_h2yge")
+
+[node name="parede" parent="." instance=ExtResource("3_h2yge")]
+position = Vector2(12, 8)
+
+[node name="parede2" parent="." instance=ExtResource("3_h2yge")]
+position = Vector2(2, 639)
+
+[node name="parede3" parent="." instance=ExtResource("3_h2yge")]
+position = Vector2(-9, -186)
+rotation = 1.5705901
+
+[node name="parede4" parent="." instance=ExtResource("3_h2yge")]
+position = Vector2(1160, -184.00002)
+rotation = 1.5705901
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="VelocityLabel" type="Label" parent="CanvasLayer"]
+offset_right = 40.0
+offset_bottom = 23.0
+label_settings = SubResource("LabelSettings_h2yge")

@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://cevg3rl6ooe11"]
+
+[ext_resource type="Texture2D" uid="uid://ds0nvjfn8ogfu" path="res://New Piskel (2).png" id="1_a2w5h"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_a2w5h"]
+size = Vector2(1211, 64)
+
+[node name="parede" type="StaticBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(573.5, 0)
+scale = Vector2(18.921875, 1)
+texture = ExtResource("1_a2w5h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(573.5, 0)
+shape = SubResource("RectangleShape2D_a2w5h")
